@@ -8,7 +8,7 @@ CSE student focused on software development and IoT-based projects.
 - IoT Smart Glass for Blind People (IoT project)
 
 ## Skills
-HTML, CSS, JavaScript, Basic IoT Concepts
+HTML, CSS, JavaScript, Basic IoT Concepts, Python
 
 ## Contact
 Email: panduukushi@gmail.com
